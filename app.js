@@ -258,10 +258,10 @@
       },
       subject: {
         decline: {
-          formal: { tpl: 'Re: {topic}', fb: 'Re: your meeting invitation' },
-          warm: { tpl: 'Re: {topic}', fb: 'Re: your invitation' },
-          concise: { tpl: 'Re: {topic}', fb: 'Re: your meeting invitation' },
-          exec: { tpl: 'Re: {topic}', fb: 'Re: your meeting invitation' }
+          formal: { tpl: 'Re: {topic}', fb: 'your meeting invitation' },
+          warm: { tpl: 'Re: {topic}', fb: 'your invitation' },
+          concise: { tpl: 'Re: {topic}', fb: 'your meeting invitation' },
+          exec: { tpl: 'Re: {topic}', fb: 'your meeting invitation' }
         },
         reschedule: {
           formal: { tpl: 'Reschedule request — {topic}', fb: 'Could we find another time?' },
@@ -270,22 +270,22 @@
           exec: { tpl: 'Reschedule request — {topic}', fb: 'A request to adjust our meeting time' }
         },
         declineProposal: {
-          formal: { tpl: 'Re: {topic}', fb: 'Re: your proposal and quote' },
-          warm: { tpl: 'Re: {topic}', fb: 'Re: your proposal' },
-          concise: { tpl: 'Re: {topic}', fb: 'Re: your proposal' },
-          exec: { tpl: 'Re: {topic}', fb: 'Re: your proposal and quotation' }
+          formal: { tpl: 'Re: {topic}', fb: 'your proposal and quote' },
+          warm: { tpl: 'Re: {topic}', fb: 'your proposal' },
+          concise: { tpl: 'Re: {topic}', fb: 'your proposal' },
+          exec: { tpl: 'Re: {topic}', fb: 'your proposal and quotation' }
         },
         request: {
-          formal: { tpl: 'Request: {topic}', fb: 'A quick request' },
-          warm: { tpl: 'Quick favor — {topic}', fb: 'Quick favor' },
-          concise: { tpl: 'Request: {topic}', fb: 'Quick request' },
-          exec: { tpl: 'Request: {topic}', fb: 'A request for your support' }
+          formal: { tpl: 'Request: {topic}', fb: 'could you help with the following?' },
+          warm: { tpl: 'Quick favor — {topic}', fb: 'could you help with something?' },
+          concise: { tpl: 'Request: {topic}', fb: 'could you check this?' },
+          exec: { tpl: 'Request: {topic}', fb: 'could you support this request?' }
         },
         notice: {
-          formal: { tpl: 'Notice: {topic}', fb: 'Team notice — your cooperation appreciated' },
-          warm: { tpl: 'Heads-up: {topic}', fb: 'Quick heads-up for the team' },
-          concise: { tpl: 'Notice: {topic}', fb: 'Team notice' },
-          exec: { tpl: 'Notice: {topic}', fb: 'Team announcement' }
+          formal: { tpl: 'Notice: {topic}', fb: 'team announcement — your cooperation appreciated' },
+          warm: { tpl: 'Heads-up: {topic}', fb: 'a quick note for the team' },
+          concise: { tpl: 'Notice: {topic}', fb: 'please review' },
+          exec: { tpl: 'Notice: {topic}', fb: 'team announcement — please review' }
         },
         thanks: {
           formal: { tpl: 'Thank you — following up after our meeting', fb: 'Thank you' },
@@ -703,9 +703,9 @@
           exec: { tpl: '[회신] {topic}', fb: '요청하신 일정 건 회신드립니다' }
         },
         reschedule: {
-          formal: { tpl: '[일정 조율] {topic}', fb: '미팅 일정 조율 요청드립니다' },
-          warm: { tpl: '[일정 조율] {topic}', fb: '미팅 일정 조율 요청드려요' },
-          concise: { tpl: '[일정 조율] {topic}', fb: '일정 조정 부탁드립니다' },
+          formal: { tpl: '[일정 조율] {topic}', fb: '미팅 시간을 조정하고 싶습니다' },
+          warm: { tpl: '[일정 조율] {topic}', fb: '미팅 시간을 조정하고 싶어요' },
+          concise: { tpl: '[일정 조율] {topic}', fb: '미팅 시간 조정 부탁드립니다' },
           exec: { tpl: '[일정 조율] {topic}', fb: '미팅 일정 조정 요청드립니다' }
         },
         declineProposal: {
@@ -715,16 +715,16 @@
           exec: { tpl: '[제안 회신] {topic}', fb: '제안서 검토 결과 회신드립니다' }
         },
         request: {
-          formal: { tpl: '[업무 요청] {topic}', fb: '업무 요청 드립니다' },
-          warm: { tpl: '[부탁] {topic}', fb: '잠깐 부탁드릴 게 있어요' },
-          concise: { tpl: '[업무 요청] {topic}', fb: '업무 요청드립니다' },
-          exec: { tpl: '[업무 요청] {topic}', fb: '업무 협조 요청드립니다' }
+          formal: { tpl: '[업무 요청] {topic}', fb: '확인 부탁드립니다' },
+          warm: { tpl: '[부탁] {topic}', fb: '작은 도움 요청드려요' },
+          concise: { tpl: '[업무 요청] {topic}', fb: '확인 후 회신 부탁드립니다' },
+          exec: { tpl: '[업무 요청] {topic}', fb: '업무 협조 부탁드립니다' }
         },
         notice: {
           formal: { tpl: '[공지] {topic}', fb: '협조 요청드립니다' },
-          warm: { tpl: '[공지] {topic}', fb: '팀 공지' },
-          concise: { tpl: '[공지] {topic}', fb: '공지드립니다' },
-          exec: { tpl: '[공지] {topic}', fb: '공지사항 안내드립니다' }
+          warm: { tpl: '[공지] {topic}', fb: '잠깐 확인해 주세요' },
+          concise: { tpl: '[공지] {topic}', fb: '아래 내용 확인 부탁드립니다' },
+          exec: { tpl: '[공지] {topic}', fb: '전 팀원 확인 부탁드립니다' }
         },
         thanks: {
           formal: { tpl: '감사의 말씀 드립니다', fb: '감사의 말씀 드립니다' },
@@ -1358,6 +1358,11 @@
       meta.textContent = ui['hist.summary'].replace('{preset}', pname).replace('{tone}', tname).replace('{time}', '');
       btn.appendChild(top);
       btn.appendChild(meta);
+      var snip = document.createElement('span');
+      snip.className = 'hist-snip';
+      var parts = (item.body || '').split('\n\n');
+      snip.textContent = trimStr(parts[1] || parts[0] || '');
+      btn.appendChild(snip);
       list.appendChild(btn);
     });
   }
